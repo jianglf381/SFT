@@ -1,0 +1,38 @@
+# ============================================
+# 重要提示：PyTorch 需要单独安装 CUDA 版本
+# ============================================
+# 请先安装 PyTorch CUDA 版本（根据您的 CUDA 版本选择）：
+# 
+# CUDA 11.8:
+#   pip install torch>=2.0.0 torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+# 
+# CUDA 12.1:
+#   pip install torch>=2.0.0 torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+# 
+# CUDA 12.4:
+#   pip install torch>=2.0.0 torchvision torchaudio --index-url https://download.pytorch.org/whl/cu124
+# 
+# 或者访问 https://pytorch.org/get-started/locally/ 获取最新安装命令
+# ============================================
+
+# 核心深度学习框架
+# 注意：torch 需要单独安装 CUDA 版本（见上方说明）
+# torch>=2.0.0  # 已注释，需要单独安装 CUDA 版本
+
+# 重要：transformers、peft 和 trl 版本必须兼容
+# 经过测试的兼容版本组合：
+# - transformers 4.40.2 与 trl 0.8.6 兼容
+# - 如果遇到 processing_class 错误，请使用以下固定版本
+# 注意：torch 需要单独安装（见上方说明）
+# torch==2.5.1  # 已注释，需要单独安装 CUDA 版本
+transformers==4.40.2
+accelerate==0.30.1
+peft==0.10.0
+trl==0.8.6
+bitsandbytes>=0.41.0,<0.45.0
+datasets>=2.14.0,<3.0.0
+pandas>=2.0.0
+jsonlines>=4.0.0
+tqdm>=4.66.0
+numpy>=1.24.0,<2.0.0
+tabulate>=0.9.0

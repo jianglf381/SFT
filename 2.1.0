@@ -1,0 +1,20 @@
+Looking in indexes: https://download.pytorch.org/whl/cu121
+Collecting torch
+  Using cached https://download.pytorch.org/whl/cu121/torch-2.5.1%2Bcu121-cp312-cp312-win_amd64.whl (2449.3 MB)
+Collecting torchvision
+  Using cached https://download.pytorch.org/whl/cu121/torchvision-0.20.1%2Bcu121-cp312-cp312-win_amd64.whl (6.1 MB)
+Collecting torchaudio
+  Using cached https://download.pytorch.org/whl/cu121/torchaudio-2.5.1%2Bcu121-cp312-cp312-win_amd64.whl (4.1 MB)
+Requirement already satisfied: filelock in d:\anaconda\envs\myenv01\lib\site-packages (from torch) (3.17.0)
+Requirement already satisfied: typing-extensions>=4.8.0 in d:\anaconda\envs\myenv01\lib\site-packages (from torch) (4.15.0)
+Requirement already satisfied: networkx in d:\anaconda\envs\myenv01\lib\site-packages (from torch) (3.4.2)
+Requirement already satisfied: jinja2 in d:\anaconda\envs\myenv01\lib\site-packages (from torch) (3.1.5)
+Requirement already satisfied: fsspec in d:\anaconda\envs\myenv01\lib\site-packages (from torch) (2025.9.0)
+Requirement already satisfied: setuptools in d:\anaconda\envs\myenv01\lib\site-packages (from torch) (75.8.0)
+Requirement already satisfied: sympy==1.13.1 in d:\anaconda\envs\myenv01\lib\site-packages (from torch) (1.13.1)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in d:\anaconda\envs\myenv01\lib\site-packages (from sympy==1.13.1->torch) (1.3.0)
+Requirement already satisfied: numpy in d:\anaconda\envs\myenv01\lib\site-packages (from torchvision) (2.0.1)
+Requirement already satisfied: pillow!=8.3.*,>=5.3.0 in d:\anaconda\envs\myenv01\lib\site-packages (from torchvision) (11.1.0)
+Requirement already satisfied: MarkupSafe>=2.0 in d:\anaconda\envs\myenv01\lib\site-packages (from jinja2->torch) (3.0.2)
+Installing collected packages: torch, torchvision, torchaudio
+Successfully installed torch-2.5.1+cu121 torchaudio-2.5.1+cu121 torchvision-0.20.1+cu121
