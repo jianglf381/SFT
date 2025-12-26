@@ -156,7 +156,7 @@ def load_finetuned_model():
     )
     
     # 加载LoRA权重
-    model = PeftModel.from_pretrained(base_model, "lora_model")
+    model = PeftModel.from_pretrained(base_model, "outputs")
     model.eval()  # 设置为评估模式
     
     print("Finetuned模型加载完成")

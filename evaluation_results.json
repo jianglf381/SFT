@@ -1,0 +1,1200 @@
+{
+  "base_model": {
+    "model_name": "Base模型",
+    "total_cases": 20,
+    "successful_parses": 20,
+    "exact_matches": 0,
+    "total_key_accuracy": 0.0,
+    "total_value_accuracy": 0.0,
+    "total_time_ms": 22416.648626327515,
+    "detailed_results": [
+      {
+        "case_id": 1,
+        "input": "请帮我查询query-cluster集群，这是一个mysql数据库集群",
+        "expected": {
+          "clusterName": "query-cluster",
+          "clusterId": "query-001",
+          "dbtype": "mysql"
+        },
+        "predicted": {
+          "cluster_name": "query-cluster",
+          "cluster_id": "1234567890",
+          "database_type": "MySQL"
+        },
+        "time_ms": 1517.9164409637451,
+        "accuracy": {
+          "exact_match": false,
+          "key_accuracy": 0.0,
+          "value_accuracy": 0.0,
+          "correct_keys": [],
+          "missing_keys": [
+            "clusterId",
+            "clusterName",
+            "dbtype"
+          ],
+          "wrong_values": {}
+        }
+      },
+      {
+        "case_id": 2,
+        "input": "我需要获取search-db集群的详细信息，数据库类型为postgresql",
+        "expected": {
+          "clusterName": "search-db",
+          "clusterId": "search-12345",
+          "dbtype": "postgresql"
+        },
+        "predicted": {
+          "cluster_name": "search-db",
+          "cluster_id": "1234567890",
+          "database_type": "postgresql"
+        },
+        "time_ms": 1118.5932159423828,
+        "accuracy": {
+          "exact_match": false,
+          "key_accuracy": 0.0,
+          "value_accuracy": 0.0,
+          "correct_keys": [],
+          "missing_keys": [
+            "clusterId",
+            "clusterName",
+            "dbtype"
+          ],
+          "wrong_values": {}
+        }
+      },
+      {
+        "case_id": 3,
+        "input": "展示analyze-instance集群的配置，mongodb类型",
+        "expected": {
+          "clusterName": "analyze-instance",
+          "clusterId": "analyze-999",
+          "dbtype": "mongodb"
+        },
+        "predicted": {
+          "cluster_name": "analyze-instance",
+          "cluster_id": "1234567890",
+          "database_type": "mongodb"
+        },
+        "time_ms": 1130.662202835083,
+        "accuracy": {
+          "exact_match": false,
+          "key_accuracy": 0.0,
+          "value_accuracy": 0.0,
+          "correct_keys": [],
+          "missing_keys": [
+            "clusterId",
+            "clusterName",
+            "dbtype"
+          ],
+          "wrong_values": {}
+        }
+      },
+      {
+        "case_id": 4,
+        "input": "获取monitor-service这个redis集群的相关信息",
+        "expected": {
+          "clusterName": "monitor-service",
+          "clusterId": "monitor-2024",
+          "dbtype": "redis"
+        },
+        "predicted": {
+          "cluster_name": "monitor-service",
+          "cluster_id": "1234567890",
+          "database_type": "Redis"
+        },
+        "time_ms": 1122.29585647583,
+        "accuracy": {
+          "exact_match": false,
+          "key_accuracy": 0.0,
+          "value_accuracy": 0.0,
+          "correct_keys": [],
+          "missing_keys": [
+            "clusterId",
+            "clusterName",
+            "dbtype"
+          ],
+          "wrong_values": {}
+        }
+      },
+      {
+        "case_id": 5,
+        "input": "查询backup-cluster集群数据，elasticsearch数据库",
+        "expected": {
+          "clusterName": "backup-cluster",
+          "clusterId": "backup-888",
+          "dbtype": "elasticsearch"
+        },
+        "predicted": {
+          "cluster_name": "backup-cluster",
+          "cluster_id": "1234567890",
+          "database_type": "es"
+        },
+        "time_ms": 1131.476879119873,
+        "accuracy": {
+          "exact_match": false,
+          "key_accuracy": 0.0,
+          "value_accuracy": 0.0,
+          "correct_keys": [],
+          "missing_keys": [
+            "clusterId",
+            "clusterName",
+            "dbtype"
+          ],
+          "wrong_values": {}
+        }
+      },
+      {
+        "case_id": 6,
+        "input": "请帮我查询archive-db集群，这是一个mysql数据库集群",
+        "expected": {
+          "clusterName": "archive-db",
+          "clusterId": "archive-777",
+          "dbtype": "mysql"
+        },
+        "predicted": {
+          "cluster_name": "archive-db",
+          "cluster_id": "1234567890",
+          "database_type": "MySQL"
+        },
+        "time_ms": 1115.7279014587402,
+        "accuracy": {
+          "exact_match": false,
+          "key_accuracy": 0.0,
+          "value_accuracy": 0.0,
+          "correct_keys": [],
+          "missing_keys": [
+            "clusterId",
+            "clusterName",
+            "dbtype"
+          ],
+          "wrong_values": {}
+        }
+      },
+      {
+        "case_id": 7,
+        "input": "我需要获取temp-cluster集群的详细信息，数据库类型为postgresql",
+        "expected": {
+          "clusterName": "temp-cluster",
+          "clusterId": "temp-666",
+          "dbtype": "postgresql"
+        },
+        "predicted": {
+          "cluster_name": "temp-cluster",
+          "cluster_id": "1234567890",
+          "database_type": "postgresql"
+        },
+        "time_ms": 1102.6501655578613,
+        "accuracy": {
+          "exact_match": false,
+          "key_accuracy": 0.0,
+          "value_accuracy": 0.0,
+          "correct_keys": [],
+          "missing_keys": [
+            "clusterId",
+            "clusterName",
+            "dbtype"
+          ],
+          "wrong_values": {}
+        }
+      },
+      {
+        "case_id": 8,
+        "input": "展示cache-instance集群的配置，mongodb类型",
+        "expected": {
+          "clusterName": "cache-instance",
+          "clusterId": "cache-555",
+          "dbtype": "mongodb"
+        },
+        "predicted": {
+          "cluster_name": "cache-instance",
+          "cluster_id": "1234567890",
+          "database_type": "mongodb"
+        },
+        "time_ms": 1103.2500267028809,
+        "accuracy": {
+          "exact_match": false,
+          "key_accuracy": 0.0,
+          "value_accuracy": 0.0,
+          "correct_keys": [],
+          "missing_keys": [
+            "clusterId",
+            "clusterName",
+            "dbtype"
+          ],
+          "wrong_values": {}
+        }
+      },
+      {
+        "case_id": 9,
+        "input": "获取log-service这个redis集群的相关信息",
+        "expected": {
+          "clusterName": "log-service",
+          "clusterId": "log-444",
+          "dbtype": "redis"
+        },
+        "predicted": {
+          "cluster_name": "log-service",
+          "cluster_id": "1234567890",
+          "database_type": "Redis"
+        },
+        "time_ms": 1101.621150970459,
+        "accuracy": {
+          "exact_match": false,
+          "key_accuracy": 0.0,
+          "value_accuracy": 0.0,
+          "correct_keys": [],
+          "missing_keys": [
+            "clusterId",
+            "clusterName",
+            "dbtype"
+          ],
+          "wrong_values": {}
+        }
+      },
+      {
+        "case_id": 10,
+        "input": "查询meta-cluster集群数据，elasticsearch数据库",
+        "expected": {
+          "clusterName": "meta-cluster",
+          "clusterId": "meta-333",
+          "dbtype": "elasticsearch"
+        },
+        "predicted": {
+          "cluster_name": "my_cluster",
+          "cluster_id": "my_cluster_id",
+          "database_type": "elasticsearch"
+        },
+        "time_ms": 943.5949325561523,
+        "accuracy": {
+          "exact_match": false,
+          "key_accuracy": 0.0,
+          "value_accuracy": 0.0,
+          "correct_keys": [],
+          "missing_keys": [
+            "clusterId",
+            "clusterName",
+            "dbtype"
+          ],
+          "wrong_values": {}
+        }
+      },
+      {
+        "case_id": 11,
+        "input": "请帮我查询query-cluster集群，这是一个mysql数据库集群",
+        "expected": {
+          "clusterName": "query-cluster",
+          "clusterId": "query-001",
+          "dbtype": "mysql"
+        },
+        "predicted": {
+          "cluster_name": "query-cluster",
+          "cluster_id": "1234567890",
+          "database_type": "MySQL"
+        },
+        "time_ms": 1133.216381072998,
+        "accuracy": {
+          "exact_match": false,
+          "key_accuracy": 0.0,
+          "value_accuracy": 0.0,
+          "correct_keys": [],
+          "missing_keys": [
+            "clusterId",
+            "clusterName",
+            "dbtype"
+          ],
+          "wrong_values": {}
+        }
+      },
+      {
+        "case_id": 12,
+        "input": "我需要获取search-db集群的详细信息，数据库类型为postgresql",
+        "expected": {
+          "clusterName": "search-db",
+          "clusterId": "search-12345",
+          "dbtype": "postgresql"
+        },
+        "predicted": {
+          "cluster_name": "search-db",
+          "cluster_id": "1234567890",
+          "database_type": "postgresql"
+        },
+        "time_ms": 1118.6413764953613,
+        "accuracy": {
+          "exact_match": false,
+          "key_accuracy": 0.0,
+          "value_accuracy": 0.0,
+          "correct_keys": [],
+          "missing_keys": [
+            "clusterId",
+            "clusterName",
+            "dbtype"
+          ],
+          "wrong_values": {}
+        }
+      },
+      {
+        "case_id": 13,
+        "input": "展示analyze-instance集群的配置，mongodb类型",
+        "expected": {
+          "clusterName": "analyze-instance",
+          "clusterId": "analyze-999",
+          "dbtype": "mongodb"
+        },
+        "predicted": {
+          "cluster_name": "analyze-instance",
+          "cluster_id": "1234567890",
+          "database_type": "mongodb"
+        },
+        "time_ms": 1113.4114265441895,
+        "accuracy": {
+          "exact_match": false,
+          "key_accuracy": 0.0,
+          "value_accuracy": 0.0,
+          "correct_keys": [],
+          "missing_keys": [
+            "clusterId",
+            "clusterName",
+            "dbtype"
+          ],
+          "wrong_values": {}
+        }
+      },
+      {
+        "case_id": 14,
+        "input": "获取monitor-service这个redis集群的相关信息",
+        "expected": {
+          "clusterName": "monitor-service",
+          "clusterId": "monitor-2024",
+          "dbtype": "redis"
+        },
+        "predicted": {
+          "cluster_name": "monitor-service",
+          "cluster_id": "1234567890",
+          "database_type": "Redis"
+        },
+        "time_ms": 1111.3200187683105,
+        "accuracy": {
+          "exact_match": false,
+          "key_accuracy": 0.0,
+          "value_accuracy": 0.0,
+          "correct_keys": [],
+          "missing_keys": [
+            "clusterId",
+            "clusterName",
+            "dbtype"
+          ],
+          "wrong_values": {}
+        }
+      },
+      {
+        "case_id": 15,
+        "input": "查询backup-cluster集群数据，elasticsearch数据库",
+        "expected": {
+          "clusterName": "backup-cluster",
+          "clusterId": "backup-888",
+          "dbtype": "elasticsearch"
+        },
+        "predicted": {
+          "cluster_name": "backup-cluster",
+          "cluster_id": "1234567890",
+          "database_type": "es"
+        },
+        "time_ms": 1117.7525520324707,
+        "accuracy": {
+          "exact_match": false,
+          "key_accuracy": 0.0,
+          "value_accuracy": 0.0,
+          "correct_keys": [],
+          "missing_keys": [
+            "clusterId",
+            "clusterName",
+            "dbtype"
+          ],
+          "wrong_values": {}
+        }
+      },
+      {
+        "case_id": 16,
+        "input": "请帮我查询archive-db集群，这是一个mysql数据库集群",
+        "expected": {
+          "clusterName": "archive-db",
+          "clusterId": "archive-777",
+          "dbtype": "mysql"
+        },
+        "predicted": {
+          "cluster_name": "archive-db",
+          "cluster_id": "1234567890",
+          "database_type": "MySQL"
+        },
+        "time_ms": 1118.741750717163,
+        "accuracy": {
+          "exact_match": false,
+          "key_accuracy": 0.0,
+          "value_accuracy": 0.0,
+          "correct_keys": [],
+          "missing_keys": [
+            "clusterId",
+            "clusterName",
+            "dbtype"
+          ],
+          "wrong_values": {}
+        }
+      },
+      {
+        "case_id": 17,
+        "input": "我需要获取temp-cluster集群的详细信息，数据库类型为postgresql",
+        "expected": {
+          "clusterName": "temp-cluster",
+          "clusterId": "temp-666",
+          "dbtype": "postgresql"
+        },
+        "predicted": {
+          "cluster_name": "temp-cluster",
+          "cluster_id": "1234567890",
+          "database_type": "postgresql"
+        },
+        "time_ms": 1120.056390762329,
+        "accuracy": {
+          "exact_match": false,
+          "key_accuracy": 0.0,
+          "value_accuracy": 0.0,
+          "correct_keys": [],
+          "missing_keys": [
+            "clusterId",
+            "clusterName",
+            "dbtype"
+          ],
+          "wrong_values": {}
+        }
+      },
+      {
+        "case_id": 18,
+        "input": "展示cache-instance集群的配置，mongodb类型",
+        "expected": {
+          "clusterName": "cache-instance",
+          "clusterId": "cache-555",
+          "dbtype": "mongodb"
+        },
+        "predicted": {
+          "cluster_name": "cache-instance",
+          "cluster_id": "1234567890",
+          "database_type": "mongodb"
+        },
+        "time_ms": 1121.9127178192139,
+        "accuracy": {
+          "exact_match": false,
+          "key_accuracy": 0.0,
+          "value_accuracy": 0.0,
+          "correct_keys": [],
+          "missing_keys": [
+            "clusterId",
+            "clusterName",
+            "dbtype"
+          ],
+          "wrong_values": {}
+        }
+      },
+      {
+        "case_id": 19,
+        "input": "获取log-service这个redis集群的相关信息",
+        "expected": {
+          "clusterName": "log-service",
+          "clusterId": "log-444",
+          "dbtype": "redis"
+        },
+        "predicted": {
+          "cluster_name": "log-service",
+          "cluster_id": "1234567890",
+          "database_type": "Redis"
+        },
+        "time_ms": 1119.3211078643799,
+        "accuracy": {
+          "exact_match": false,
+          "key_accuracy": 0.0,
+          "value_accuracy": 0.0,
+          "correct_keys": [],
+          "missing_keys": [
+            "clusterId",
+            "clusterName",
+            "dbtype"
+          ],
+          "wrong_values": {}
+        }
+      },
+      {
+        "case_id": 20,
+        "input": "查询meta-cluster集群数据，elasticsearch数据库",
+        "expected": {
+          "clusterName": "meta-cluster",
+          "clusterId": "meta-333",
+          "dbtype": "elasticsearch"
+        },
+        "predicted": {
+          "cluster_name": "my_cluster",
+          "cluster_id": "my_cluster_id",
+          "database_type": "elasticsearch"
+        },
+        "time_ms": 954.4861316680908,
+        "accuracy": {
+          "exact_match": false,
+          "key_accuracy": 0.0,
+          "value_accuracy": 0.0,
+          "correct_keys": [],
+          "missing_keys": [
+            "clusterId",
+            "clusterName",
+            "dbtype"
+          ],
+          "wrong_values": {}
+        }
+      }
+    ],
+    "parse_success_rate": 1.0,
+    "exact_match_rate": 0.0,
+    "avg_key_accuracy": 0.0,
+    "avg_value_accuracy": 0.0,
+    "avg_time_ms": 1120.8324313163757
+  },
+  "finetuned_model": {
+    "model_name": "Finetuned模型",
+    "total_cases": 20,
+    "successful_parses": 20,
+    "exact_matches": 0,
+    "total_key_accuracy": 20.0,
+    "total_value_accuracy": 12.666666666666664,
+    "total_time_ms": 27446.776628494263,
+    "detailed_results": [
+      {
+        "case_id": 1,
+        "input": "请帮我查询query-cluster集群，这是一个mysql数据库集群",
+        "expected": {
+          "clusterName": "query-cluster",
+          "clusterId": "query-001",
+          "dbtype": "mysql"
+        },
+        "predicted": {
+          "clusterName": "query-cluster",
+          "clusterId": "db-21965",
+          "dbtype": "mysql"
+        },
+        "time_ms": 1479.6857833862305,
+        "accuracy": {
+          "exact_match": false,
+          "key_accuracy": 1.0,
+          "value_accuracy": 0.6666666666666666,
+          "correct_keys": [
+            "clusterName",
+            "dbtype"
+          ],
+          "missing_keys": [],
+          "wrong_values": {
+            "clusterId": [
+              "db-21965",
+              "query-001"
+            ]
+          }
+        }
+      },
+      {
+        "case_id": 2,
+        "input": "我需要获取search-db集群的详细信息，数据库类型为postgresql",
+        "expected": {
+          "clusterName": "search-db",
+          "clusterId": "search-12345",
+          "dbtype": "postgresql"
+        },
+        "predicted": {
+          "clusterName": "search-db",
+          "clusterId": "db-14358",
+          "dbtype": "postgresql"
+        },
+        "time_ms": 1377.5229454040527,
+        "accuracy": {
+          "exact_match": false,
+          "key_accuracy": 1.0,
+          "value_accuracy": 0.6666666666666666,
+          "correct_keys": [
+            "clusterName",
+            "dbtype"
+          ],
+          "missing_keys": [],
+          "wrong_values": {
+            "clusterId": [
+              "db-14358",
+              "search-12345"
+            ]
+          }
+        }
+      },
+      {
+        "case_id": 3,
+        "input": "展示analyze-instance集群的配置，mongodb类型",
+        "expected": {
+          "clusterName": "analyze-instance",
+          "clusterId": "analyze-999",
+          "dbtype": "mongodb"
+        },
+        "predicted": {
+          "clusterName": "analyze-cluster",
+          "clusterId": "db-13869",
+          "dbtype": "mongodb"
+        },
+        "time_ms": 1266.6876316070557,
+        "accuracy": {
+          "exact_match": false,
+          "key_accuracy": 1.0,
+          "value_accuracy": 0.3333333333333333,
+          "correct_keys": [
+            "dbtype"
+          ],
+          "missing_keys": [],
+          "wrong_values": {
+            "clusterId": [
+              "db-13869",
+              "analyze-999"
+            ],
+            "clusterName": [
+              "analyze-cluster",
+              "analyze-instance"
+            ]
+          }
+        }
+      },
+      {
+        "case_id": 4,
+        "input": "获取monitor-service这个redis集群的相关信息",
+        "expected": {
+          "clusterName": "monitor-service",
+          "clusterId": "monitor-2024",
+          "dbtype": "redis"
+        },
+        "predicted": {
+          "clusterName": "monitor-service",
+          "clusterId": "db-32561",
+          "dbtype": "redis"
+        },
+        "time_ms": 1267.1623229980469,
+        "accuracy": {
+          "exact_match": false,
+          "key_accuracy": 1.0,
+          "value_accuracy": 0.6666666666666666,
+          "correct_keys": [
+            "clusterName",
+            "dbtype"
+          ],
+          "missing_keys": [],
+          "wrong_values": {
+            "clusterId": [
+              "db-32561",
+              "monitor-2024"
+            ]
+          }
+        }
+      },
+      {
+        "case_id": 5,
+        "input": "查询backup-cluster集群数据，elasticsearch数据库",
+        "expected": {
+          "clusterName": "backup-cluster",
+          "clusterId": "backup-888",
+          "dbtype": "elasticsearch"
+        },
+        "predicted": {
+          "clusterName": "backup-cluster",
+          "clusterId": "id-82365",
+          "dbtype": "elasticsearch"
+        },
+        "time_ms": 1308.5906505584717,
+        "accuracy": {
+          "exact_match": false,
+          "key_accuracy": 1.0,
+          "value_accuracy": 0.6666666666666666,
+          "correct_keys": [
+            "clusterName",
+            "dbtype"
+          ],
+          "missing_keys": [],
+          "wrong_values": {
+            "clusterId": [
+              "id-82365",
+              "backup-888"
+            ]
+          }
+        }
+      },
+      {
+        "case_id": 6,
+        "input": "请帮我查询archive-db集群，这是一个mysql数据库集群",
+        "expected": {
+          "clusterName": "archive-db",
+          "clusterId": "archive-777",
+          "dbtype": "mysql"
+        },
+        "predicted": {
+          "clusterName": "archive-db",
+          "clusterId": "c10296",
+          "dbtype": "mysql"
+        },
+        "time_ms": 1357.2781085968018,
+        "accuracy": {
+          "exact_match": false,
+          "key_accuracy": 1.0,
+          "value_accuracy": 0.6666666666666666,
+          "correct_keys": [
+            "clusterName",
+            "dbtype"
+          ],
+          "missing_keys": [],
+          "wrong_values": {
+            "clusterId": [
+              "c10296",
+              "archive-777"
+            ]
+          }
+        }
+      },
+      {
+        "case_id": 7,
+        "input": "我需要获取temp-cluster集群的详细信息，数据库类型为postgresql",
+        "expected": {
+          "clusterName": "temp-cluster",
+          "clusterId": "temp-666",
+          "dbtype": "postgresql"
+        },
+        "predicted": {
+          "clusterName": "temp-cluster",
+          "clusterId": "db-38294",
+          "dbtype": "postgresql"
+        },
+        "time_ms": 1393.4321403503418,
+        "accuracy": {
+          "exact_match": false,
+          "key_accuracy": 1.0,
+          "value_accuracy": 0.6666666666666666,
+          "correct_keys": [
+            "clusterName",
+            "dbtype"
+          ],
+          "missing_keys": [],
+          "wrong_values": {
+            "clusterId": [
+              "db-38294",
+              "temp-666"
+            ]
+          }
+        }
+      },
+      {
+        "case_id": 8,
+        "input": "展示cache-instance集群的配置，mongodb类型",
+        "expected": {
+          "clusterName": "cache-instance",
+          "clusterId": "cache-555",
+          "dbtype": "mongodb"
+        },
+        "predicted": {
+          "clusterName": "cache-instance",
+          "clusterId": "db-10536",
+          "dbtype": "mongodb"
+        },
+        "time_ms": 1369.264841079712,
+        "accuracy": {
+          "exact_match": false,
+          "key_accuracy": 1.0,
+          "value_accuracy": 0.6666666666666666,
+          "correct_keys": [
+            "clusterName",
+            "dbtype"
+          ],
+          "missing_keys": [],
+          "wrong_values": {
+            "clusterId": [
+              "db-10536",
+              "cache-555"
+            ]
+          }
+        }
+      },
+      {
+        "case_id": 9,
+        "input": "获取log-service这个redis集群的相关信息",
+        "expected": {
+          "clusterName": "log-service",
+          "clusterId": "log-444",
+          "dbtype": "redis"
+        },
+        "predicted": {
+          "clusterName": "log-service",
+          "clusterId": "db-12564",
+          "dbtype": "redis"
+        },
+        "time_ms": 1355.4553985595703,
+        "accuracy": {
+          "exact_match": false,
+          "key_accuracy": 1.0,
+          "value_accuracy": 0.6666666666666666,
+          "correct_keys": [
+            "clusterName",
+            "dbtype"
+          ],
+          "missing_keys": [],
+          "wrong_values": {
+            "clusterId": [
+              "db-12564",
+              "log-444"
+            ]
+          }
+        }
+      },
+      {
+        "case_id": 10,
+        "input": "查询meta-cluster集群数据，elasticsearch数据库",
+        "expected": {
+          "clusterName": "meta-cluster",
+          "clusterId": "meta-333",
+          "dbtype": "elasticsearch"
+        },
+        "predicted": {
+          "clusterName": "meta-cluster",
+          "clusterId": "db-10645",
+          "dbtype": "elasticsearch"
+        },
+        "time_ms": 1446.7124938964844,
+        "accuracy": {
+          "exact_match": false,
+          "key_accuracy": 1.0,
+          "value_accuracy": 0.6666666666666666,
+          "correct_keys": [
+            "clusterName",
+            "dbtype"
+          ],
+          "missing_keys": [],
+          "wrong_values": {
+            "clusterId": [
+              "db-10645",
+              "meta-333"
+            ]
+          }
+        }
+      },
+      {
+        "case_id": 11,
+        "input": "请帮我查询query-cluster集群，这是一个mysql数据库集群",
+        "expected": {
+          "clusterName": "query-cluster",
+          "clusterId": "query-001",
+          "dbtype": "mysql"
+        },
+        "predicted": {
+          "clusterName": "query-cluster",
+          "clusterId": "db-12563",
+          "dbtype": "mysql"
+        },
+        "time_ms": 1351.5591621398926,
+        "accuracy": {
+          "exact_match": false,
+          "key_accuracy": 1.0,
+          "value_accuracy": 0.6666666666666666,
+          "correct_keys": [
+            "clusterName",
+            "dbtype"
+          ],
+          "missing_keys": [],
+          "wrong_values": {
+            "clusterId": [
+              "db-12563",
+              "query-001"
+            ]
+          }
+        }
+      },
+      {
+        "case_id": 12,
+        "input": "我需要获取search-db集群的详细信息，数据库类型为postgresql",
+        "expected": {
+          "clusterName": "search-db",
+          "clusterId": "search-12345",
+          "dbtype": "postgresql"
+        },
+        "predicted": {
+          "clusterName": "search-db",
+          "clusterId": "db-13469",
+          "dbtype": "postgresql"
+        },
+        "time_ms": 1375.459909439087,
+        "accuracy": {
+          "exact_match": false,
+          "key_accuracy": 1.0,
+          "value_accuracy": 0.6666666666666666,
+          "correct_keys": [
+            "clusterName",
+            "dbtype"
+          ],
+          "missing_keys": [],
+          "wrong_values": {
+            "clusterId": [
+              "db-13469",
+              "search-12345"
+            ]
+          }
+        }
+      },
+      {
+        "case_id": 13,
+        "input": "展示analyze-instance集群的配置，mongodb类型",
+        "expected": {
+          "clusterName": "analyze-instance",
+          "clusterId": "analyze-999",
+          "dbtype": "mongodb"
+        },
+        "predicted": {
+          "clusterName": "analyze-cluster",
+          "clusterId": "db-21463",
+          "dbtype": "mongodb"
+        },
+        "time_ms": 1360.212802886963,
+        "accuracy": {
+          "exact_match": false,
+          "key_accuracy": 1.0,
+          "value_accuracy": 0.3333333333333333,
+          "correct_keys": [
+            "dbtype"
+          ],
+          "missing_keys": [],
+          "wrong_values": {
+            "clusterId": [
+              "db-21463",
+              "analyze-999"
+            ],
+            "clusterName": [
+              "analyze-cluster",
+              "analyze-instance"
+            ]
+          }
+        }
+      },
+      {
+        "case_id": 14,
+        "input": "获取monitor-service这个redis集群的相关信息",
+        "expected": {
+          "clusterName": "monitor-service",
+          "clusterId": "monitor-2024",
+          "dbtype": "redis"
+        },
+        "predicted": {
+          "clusterName": "monitor-service",
+          "clusterId": "db-10856",
+          "dbtype": "redis"
+        },
+        "time_ms": 1403.857946395874,
+        "accuracy": {
+          "exact_match": false,
+          "key_accuracy": 1.0,
+          "value_accuracy": 0.6666666666666666,
+          "correct_keys": [
+            "clusterName",
+            "dbtype"
+          ],
+          "missing_keys": [],
+          "wrong_values": {
+            "clusterId": [
+              "db-10856",
+              "monitor-2024"
+            ]
+          }
+        }
+      },
+      {
+        "case_id": 15,
+        "input": "查询backup-cluster集群数据，elasticsearch数据库",
+        "expected": {
+          "clusterName": "backup-cluster",
+          "clusterId": "backup-888",
+          "dbtype": "elasticsearch"
+        },
+        "predicted": {
+          "clusterName": "backup-cluster",
+          "clusterId": "id-81963",
+          "dbtype": "elasticsearch"
+        },
+        "time_ms": 1437.0625019073486,
+        "accuracy": {
+          "exact_match": false,
+          "key_accuracy": 1.0,
+          "value_accuracy": 0.6666666666666666,
+          "correct_keys": [
+            "clusterName",
+            "dbtype"
+          ],
+          "missing_keys": [],
+          "wrong_values": {
+            "clusterId": [
+              "id-81963",
+              "backup-888"
+            ]
+          }
+        }
+      },
+      {
+        "case_id": 16,
+        "input": "请帮我查询archive-db集群，这是一个mysql数据库集群",
+        "expected": {
+          "clusterName": "archive-db",
+          "clusterId": "archive-777",
+          "dbtype": "mysql"
+        },
+        "predicted": {
+          "clusterName": "archive-db",
+          "clusterId": "c10398",
+          "dbtype": "mysql"
+        },
+        "time_ms": 1345.7472324371338,
+        "accuracy": {
+          "exact_match": false,
+          "key_accuracy": 1.0,
+          "value_accuracy": 0.6666666666666666,
+          "correct_keys": [
+            "clusterName",
+            "dbtype"
+          ],
+          "missing_keys": [],
+          "wrong_values": {
+            "clusterId": [
+              "c10398",
+              "archive-777"
+            ]
+          }
+        }
+      },
+      {
+        "case_id": 17,
+        "input": "我需要获取temp-cluster集群的详细信息，数据库类型为postgresql",
+        "expected": {
+          "clusterName": "temp-cluster",
+          "clusterId": "temp-666",
+          "dbtype": "postgresql"
+        },
+        "predicted": {
+          "clusterName": "temp-cluster",
+          "clusterId": "db-32651",
+          "dbtype": "postgresql"
+        },
+        "time_ms": 1368.4496879577637,
+        "accuracy": {
+          "exact_match": false,
+          "key_accuracy": 1.0,
+          "value_accuracy": 0.6666666666666666,
+          "correct_keys": [
+            "clusterName",
+            "dbtype"
+          ],
+          "missing_keys": [],
+          "wrong_values": {
+            "clusterId": [
+              "db-32651",
+              "temp-666"
+            ]
+          }
+        }
+      },
+      {
+        "case_id": 18,
+        "input": "展示cache-instance集群的配置，mongodb类型",
+        "expected": {
+          "clusterName": "cache-instance",
+          "clusterId": "cache-555",
+          "dbtype": "mongodb"
+        },
+        "predicted": {
+          "clusterName": "cache-instance",
+          "clusterId": "db-12857",
+          "dbtype": "mongodb"
+        },
+        "time_ms": 1355.2358150482178,
+        "accuracy": {
+          "exact_match": false,
+          "key_accuracy": 1.0,
+          "value_accuracy": 0.6666666666666666,
+          "correct_keys": [
+            "clusterName",
+            "dbtype"
+          ],
+          "missing_keys": [],
+          "wrong_values": {
+            "clusterId": [
+              "db-12857",
+              "cache-555"
+            ]
+          }
+        }
+      },
+      {
+        "case_id": 19,
+        "input": "获取log-service这个redis集群的相关信息",
+        "expected": {
+          "clusterName": "log-service",
+          "clusterId": "log-444",
+          "dbtype": "redis"
+        },
+        "predicted": {
+          "clusterName": "log-service",
+          "clusterId": "db-15463",
+          "dbtype": "redis"
+        },
+        "time_ms": 1374.070167541504,
+        "accuracy": {
+          "exact_match": false,
+          "key_accuracy": 1.0,
+          "value_accuracy": 0.6666666666666666,
+          "correct_keys": [
+            "clusterName",
+            "dbtype"
+          ],
+          "missing_keys": [],
+          "wrong_values": {
+            "clusterId": [
+              "db-15463",
+              "log-444"
+            ]
+          }
+        }
+      },
+      {
+        "case_id": 20,
+        "input": "查询meta-cluster集群数据，elasticsearch数据库",
+        "expected": {
+          "clusterName": "meta-cluster",
+          "clusterId": "meta-333",
+          "dbtype": "elasticsearch"
+        },
+        "predicted": {
+          "clusterName": "meta-cluster",
+          "clusterId": "db-10537",
+          "dbtype": "elasticsearch"
+        },
+        "time_ms": 1453.329086303711,
+        "accuracy": {
+          "exact_match": false,
+          "key_accuracy": 1.0,
+          "value_accuracy": 0.6666666666666666,
+          "correct_keys": [
+            "clusterName",
+            "dbtype"
+          ],
+          "missing_keys": [],
+          "wrong_values": {
+            "clusterId": [
+              "db-10537",
+              "meta-333"
+            ]
+          }
+        }
+      }
+    ],
+    "parse_success_rate": 1.0,
+    "exact_match_rate": 0.0,
+    "avg_key_accuracy": 1.0,
+    "avg_value_accuracy": 0.6333333333333332,
+    "avg_time_ms": 1372.3388314247131
+  }
+}
